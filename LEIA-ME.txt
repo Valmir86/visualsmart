@@ -1,0 +1,18 @@
+VITRINE SMART BRASIL — versão inicial
+
+CONTEÚDO
+- index.html: loja demonstrativa responsiva com catálogo, filtros, sacola e painel local.
+
+IMPORTANTE
+Esta é uma primeira versão visual e funcional para apresentação. Ainda NÃO está conectada à Yampi, Dropi, gateway de pagamento ou fornecedor.
+Os três produtos e preços são exemplos ilustrativos, não ofertas confirmadas. O checkout está propositalmente desativado.
+Não anuncie nem receba pagamentos até confirmar fornecedor, estoque, preço, frete, prazo, política de troca/devolução, regularização fiscal e checkout.
+
+COMO TESTAR
+1. Extraia o ZIP.
+2. Abra index.html no navegador.
+3. Clique em "Adicionar" para testar a sacola.
+4. Clique em "Painel" para visualizar o painel demonstrativo.
+
+PUBLICAÇÃO GRATUITA
+Pode publicar a pasta em um serviço de hospedagem estática como GitHub Pages ou Vercel. A publicação não cria integração com pagamentos ou fornecedores.
